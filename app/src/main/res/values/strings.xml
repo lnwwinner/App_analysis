@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Nexus Core</string>
+    <string name="title_nexus_core_analysis">Nexus Core Analysis</string>
+    <string name="mode_principal_architect">PRINCIPAL ARCHITECT MODE</string>
+    <string name="stage_mvp_review">STAGE: MVP REVIEW</string>
+    <string name="id_label">ID: 8842-AX-09</string>
+    <string name="unified_auth_microservice">Unified Auth Microservice</string>
+    <string name="infrastructure_audit">Million-dollar enterprise infrastructure audit.</string>
+    <string name="architecture_review">Architecture Review</string>
+    <string name="arch_subtitle">Clean Arch + SOLID compliant. High decoupling.</string>
+    <string name="performance">Performance</string>
+    <string name="perf_subtitle">99th percentile latency. Memory leak in GC detected.</string>
+    <string name="risk_assessment">Risk Assessment</string>
+    <string name="risk_subtitle">PII leakage risk in logging layer. Fix required.</string>
+    <string name="ai_readiness">AI Readiness</string>
+    <string name="ai_subtitle">Vector DB connectors established for Phase 2.</string>
+    <string name="critical_action_items">CRITICAL ACTION ITEMS (7)</string>
+    <string name="view_all">VIEW ALL</string>
+    <string name="rotate_rsa">Rotate RSA encryption keys (Security)</string>
+    <string name="rotate_rsa_desc">Vulnerability in Phase 1 discovery.</string>
+    <string name="refactor_datamapper">Refactor DataMapper for DRY principle</string>
+    <string name="refactor_desc">Eliminate 15% redundancy in repos.</string>
+    <string name="define_sla">Define scalability SLA for 10M peak</string>
+    <string name="sla_desc">Current overhead hits cap at 2M.</string>
+    <string name="ai_automation">AI-driven automation setup</string>
+    <string name="ai_desc">CI/CD performance regression tests.</string>
+    <string name="nav_audit">Audit</string>
+    <string name="nav_arch">Arch</string>
+    <string name="nav_risks">Risks</string>
+    <string name="nav_launch">Launch</string>
+    <string name="status_critical">CRITICAL</string>
+    <string name="status_optimal">OPTIMAL</string>
+</resources>

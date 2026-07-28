@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Nexus Core</string>
+    <string name="title_nexus_core_analysis">การวิเคราะห์ Nexus Core</string>
+    <string name="mode_principal_architect">โหมดสถาปนิกหลัก</string>
+    <string name="stage_mvp_review">ขั้นตอน: ทบทวน MVP</string>
+    <string name="id_label">รหัส: 8842-AX-09</string>
+    <string name="unified_auth_microservice">บริการไมโครเซอร์วิสตรวจสอบสิทธิ์แบบรวม</string>
+    <string name="infrastructure_audit">การตรวจสอบโครงสร้างพื้นฐานระดับองค์กรมูลค่าหลายล้านดอลลาร์</string>
+    <string name="architecture_review">ตรวจสอบสถาปัตยกรรม</string>
+    <string name="arch_subtitle">รองรับ Clean Arch + SOLID มีการแยกส่วนสูง</string>
+    <string name="performance">ประสิทธิภาพ</string>
+    <string name="perf_subtitle">เวลาแฝงเปอร์เซ็นไทล์ที่ 99 ตรวจพบหน่วยความจำรั่วไหลใน GC</string>
+    <string name="risk_assessment">ประเมินความเสี่ยง</string>
+    <string name="risk_subtitle">ความเสี่ยงการรั่วไหลของข้อมูล PII ในชั้นบันทึกข้อมูล จำเป็นต้องแก้ไข</string>
+    <string name="ai_readiness">ความพร้อมของ AI</string>
+    <string name="ai_subtitle">สร้างตัวเชื่อมต่อฐานข้อมูลเวกเตอร์สำหรับเฟส 2 แล้ว</string>
+    <string name="critical_action_items">รายการสิ่งที่ต้องทำที่สำคัญ (7)</string>
+    <string name="view_all">ดูทั้งหมด</string>
+    <string name="rotate_rsa">หมุนเวียนคีย์เข้ารหัส RSA (ความปลอดภัย)</string>
+    <string name="rotate_rsa_desc">พบช่องโหว่ในการค้นพบเฟส 1</string>
+    <string name="refactor_datamapper">ปรับปรุง DataMapper สำหรับหลักการ DRY</string>
+    <string name="refactor_desc">ลดความซ้ำซ้อน 15% ในที่เก็บข้อมูล</string>
+    <string name="define_sla">กำหนด SLA ความสามารถในการขยายระบบสำหรับจุดสูงสุด 10M</string>
+    <string name="sla_desc">ค่าใช้จ่ายส่วนเกินปัจจุบันถึงขีดจำกัดที่ 2M</string>
+    <string name="ai_automation">การตั้งค่าระบบอัตโนมัติที่ขับเคลื่อนด้วย AI</string>
+    <string name="ai_desc">การทดสอบความถดถอยของประสิทธิภาพ CI/CD</string>
+    <string name="nav_audit">ตรวจสอบ</string>
+    <string name="nav_arch">สถาปัตย์</string>
+    <string name="nav_risks">ความเสี่ยง</string>
+    <string name="nav_launch">เปิดตัว</string>
+    <string name="status_critical">วิกฤต</string>
+    <string name="status_optimal">เหมาะสม</string>
+</resources>
