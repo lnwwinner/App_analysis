@@ -25,7 +25,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.example.R
-import com.example.DashboardScreen
+import com.example.ui.dashboard.DashboardScreen
 import com.example.ui.theme.*
 import kotlinx.coroutines.launch
 
