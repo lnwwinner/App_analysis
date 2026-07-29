@@ -30,4 +30,14 @@
     <string name="nav_launch">Launch</string>
     <string name="status_critical">CRITICAL</string>
     <string name="status_optimal">OPTIMAL</string>
+    <string name="nav_item_dashboard">Dashboard</string>
+    <string name="nav_item_explorer">Project Explorer</string>
+    <string name="nav_item_architecture">Architecture</string>
+    <string name="nav_item_ai_inspector">AI Inspector</string>
+    <string name="nav_item_security">Security Center</string>
+    <string name="nav_item_performance">Performance</string>
+    <string name="nav_item_code_quality">Code Quality</string>
+    <string name="nav_item_repository">Repository</string>
+    <string name="nav_item_ai_chat">AI Chat</string>
+    <string name="nav_item_reports">Reports</string>
 </resources>

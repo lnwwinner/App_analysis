@@ -30,4 +30,14 @@
     <string name="nav_launch">เปิดตัว</string>
     <string name="status_critical">วิกฤต</string>
     <string name="status_optimal">เหมาะสม</string>
+    <string name="nav_item_dashboard">แดชบอร์ด</string>
+    <string name="nav_item_explorer">ตัวสำรวจโปรเจกต์</string>
+    <string name="nav_item_architecture">สถาปัตยกรรม</string>
+    <string name="nav_item_ai_inspector">ผู้ตรวจสอบ AI</string>
+    <string name="nav_item_security">ศูนย์ความปลอดภัย</string>
+    <string name="nav_item_performance">ประสิทธิภาพ</string>
+    <string name="nav_item_code_quality">คุณภาพโค้ด</string>
+    <string name="nav_item_repository">คลังเก็บโค้ด</string>
+    <string name="nav_item_ai_chat">แชท AI</string>
+    <string name="nav_item_reports">รายงาน</string>
 </resources>

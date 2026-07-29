@@ -13,6 +13,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -28,6 +29,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.ui.theme.*
+import com.example.ui.MainScreen
 import com.example.R
 
 class MainActivity : ComponentActivity() {
@@ -37,7 +39,7 @@ class MainActivity : ComponentActivity() {
     setContent {
       MyApplicationTheme {
         Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-          DashboardScreen(modifier = Modifier.padding(innerPadding))
+          MainScreen(modifier = Modifier.padding(innerPadding))
         }
       }
     }
@@ -45,14 +47,14 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun DashboardScreen(modifier: Modifier = Modifier) {
+fun DashboardScreen(modifier: Modifier = Modifier, onOpenDrawer: () -> Unit = {}) {
   Column(
     modifier = modifier
       .fillMaxSize()
       .background(AppBackground)
   ) {
     // App Bar
-    TopBar()
+    TopBar(onOpenDrawer = onOpenDrawer)
 
     // Main Content Viewport
     Column(
@@ -78,18 +80,22 @@ fun DashboardScreen(modifier: Modifier = Modifier) {
 }
 
 @Composable
-fun TopBar() {
+fun TopBar(onOpenDrawer: () -> Unit = {}) {
   Row(
     modifier = Modifier
       .fillMaxWidth()
       .height(64.dp)
       .background(Color.White)
       .shadow(elevation = 1.dp)
-      .padding(horizontal = 16.dp),
+      .padding(horizontal = 8.dp),
     verticalAlignment = Alignment.CenterVertically,
     horizontalArrangement = Arrangement.SpaceBetween
   ) {
     Row(verticalAlignment = Alignment.CenterVertically) {
+      IconButton(onClick = onOpenDrawer) {
+        Icon(androidx.compose.material.icons.Icons.Default.Menu, contentDescription = "Menu")
+      }
+      Spacer(modifier = Modifier.width(4.dp))
       Box(
         modifier = Modifier
           .size(40.dp)
